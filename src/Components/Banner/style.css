@@ -1,0 +1,106 @@
+.swiper{
+    position: relative !important;
+    height: calc(100vh - 100px) !important;
+}
+.swiper .swiper-button-prev{
+    position: absolute !important;
+    bottom: 0 !important;
+    left: 50% !important;
+    transform: translateX(-50%) translateY(35vh);
+    background-color: #F9F6F5;
+    padding: 10px;
+}
+.swiper .swiper-button-next{
+    position: absolute !important;
+    bottom: 0 !important;
+    left: 50% !important;
+    transform: translateX(50%) translateY(35vh);
+    background-color: #F9F6F5;
+    padding: 10px;
+}
+.swiper .swiper-button-next svg{
+    color: #222222 !important;
+}
+.swiper .swiper-button-prev svg{
+    color: #222222 !important;
+}
+
+.banner {
+    height: calc(100vh - 100px);
+    background-color: #F9F6F5;
+}
+
+.banner .wrap {
+    display: flex;
+    padding-left: 7.5%;
+    align-items: center;
+}
+
+.banner h1 {
+    font-family: Red Hat Display;
+    font-weight: 500;
+    font-size: 56px;
+    leading-trim: NONE;
+    line-height: 70px;
+    letter-spacing: 0%;
+
+}
+
+.banner p {
+    font-family: Red Hat Display;
+    font-weight: 400;
+    font-size: 20px;
+    leading-trim: NONE;
+    line-height: 32px;
+    letter-spacing: 0%;
+    color: #555555;
+    margin: 30px 0;
+}
+
+.banner form {
+    width: 50%;
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.banner .icon {
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: #402F2C;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner input {
+    border: none;
+    width: 100%;
+    padding: 16px;
+}
+
+.banner input::placeholder {
+    font-family: Red Hat Display;
+    font-weight: 400;
+    font-size: 14px;
+    leading-trim: NONE;
+    line-height: 20px;
+    letter-spacing: 0%;
+    color: #999999;
+}
+
+.banner .left a {
+    background-color: #402F2C;
+    font-family: Red Hat Display;
+    font-weight: 500;
+    font-size: 18px;
+    leading-trim: NONE;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+    padding: 16px 32px;
+    display: inline-block;
+}
