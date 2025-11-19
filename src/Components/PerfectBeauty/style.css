@@ -1,0 +1,41 @@
+.PerfectBeauty{
+display: flex;
+align-items: center;
+    gap: 40px;
+    justify-content: space-between;
+padding: 50px 0;
+}
+.PerfectBeauty p{
+    font-family: Red Hat Display;
+font-weight: 400;
+font-size: 20px;
+leading-trim: NONE;
+line-height: 32px;
+letter-spacing: 0%;
+color: #555555;
+margin: 20px 0;
+}
+
+.PerfectBeauty a{
+    font-family: Red Hat Display;
+font-weight: 500;
+font-size: 18px;
+leading-trim: NONE;
+line-height: 24px;
+letter-spacing: 0%;
+color: #ffffff;
+background-color: #402F2C;
+padding: 16px 32px;
+display: inline-block;
+}
+
+
+.PerfectBeauty h2{
+    font-family: Red Hat Display;
+font-weight: 500;
+font-size: 56px;
+leading-trim: NONE;
+line-height: 70px;
+letter-spacing: 0%;
+color: #000000;
+}
