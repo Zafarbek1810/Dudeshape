@@ -1,0 +1,17 @@
+.google{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 70px;
+}
+.google img{
+    width: 1172;
+    height: 113;
+    angle: 0 deg;
+    opacity: 1;
+    top: 877px;
+    left: 134px;
+    border-width: 1px;
+    border: 1px solid #EEEEEE
+}

@@ -1,0 +1,136 @@
+.popularproduct {
+    margin-top: 50px;
+}
+
+.popularproduct .top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 70px;
+}
+
+.popularproduct .top a {
+    font-family: Red Hat Display;
+    font-weight: 500;
+    font-size: 24px;
+    leading-trim: NONE;
+    line-height: 30px;
+    letter-spacing: 0%;
+    text-decoration: underline;
+    text-decoration-style: solid;
+    text-decoration-offset: 0%;
+    text-decoration-thickness: 0%;
+    color: #222222;
+}
+
+.popularproduct .top p {
+    font-family: Red Hat Display;
+    font-weight: 400;
+    font-size: 20px;
+    leading-trim: NONE;
+    line-height: 32px;
+    letter-spacing: 0%;
+    color: #555555;
+    margin-top: 20px;
+}
+
+.popularproduct .top h2 {
+    font-family: Red Hat Display;
+    font-weight: 500;
+    font-size: 56px;
+    leading-trim: NONE;
+    line-height: 70px;
+    letter-spacing: 0%;
+
+}
+
+
+.popularproduct .bottom {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.popularproduct .item {
+    width: 50%;
+    border: 1px solid #685A5230;
+
+}
+
+.popularproduct .item img {
+    width: 100%;
+}
+
+.popularproduct .item h3 {
+    font-family: Red Hat Display;
+    font-weight: 500;
+    font-size: 40px;
+    leading-trim: NONE;
+    line-height: 60px;
+    letter-spacing: 0%;
+    color: #222222;
+}
+
+.popularproduct .item p {
+    font-family: Red Hat Display;
+    font-weight: 400;
+    font-size: 20px;
+    leading-trim: NONE;
+    line-height: 32px;
+    letter-spacing: 0%;
+    color: #555555;
+    margin: 30px 0;
+}
+
+.popularproduct .info {
+    padding: 30px;
+}
+
+.popularproduct .links {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.popularproduct .links .chap {
+    display: flex;
+    gap: 30px;
+}
+
+.popularproduct .links a:nth-child(1) {
+    background-color: #402F2C;
+    font-family: Red Hat Display;
+    font-weight: 500;
+    font-size: 18px;
+    leading-trim: NONE;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+    padding: 16px 32px;
+    display: inline-block;
+}
+
+.popularproduct .links a:nth-child(2) {
+    font-family: Red Hat Display;
+    font-weight: 500;
+    font-size: 18px;
+    leading-trim: NONE;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: #402F2C;
+    border: 1px solid #685A5275;
+    padding: 16px 32px;
+    display: inline-block;
+}
+
+.popularproduct h4 {
+    font-family: Red Hat Display;
+    font-weight: 500;
+    font-size: 30px;
+    leading-trim: NONE;
+    line-height: 32px;
+    letter-spacing: 0%;
+    text-align: right;
+    color: #222222;
+}

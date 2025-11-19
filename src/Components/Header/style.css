@@ -1,0 +1,47 @@
+.header {
+    background-color: #F9F6F5;
+    height: 100px;
+}
+
+.header .wrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+}
+
+.header ul {
+    display: flex;
+    gap: 30px;
+}
+
+.header h3 {
+    font-family: Red Hat Display;
+    font-weight: 700;
+    font-size: 24px;
+    leading-trim: NONE;
+    line-height: 30px;
+    letter-spacing: 0%;
+    text-decoration: underline;
+    text-decoration-style: solid;
+    text-decoration-offset: 0%;
+    text-decoration-thickness: 0%;
+    color: #222222;
+    font-style: italic;
+}
+
+.header ul li a {
+    font-family: Red Hat Display;
+    font-weight: 400;
+    font-size: 16px;
+    leading-trim: NONE;
+    line-height: 20px;
+    letter-spacing: 0%;
+    color: #222222;
+}
+
+.header .right{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}

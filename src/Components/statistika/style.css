@@ -1,0 +1,43 @@
+.statistika {
+    background-color: #FDF8F5;
+    padding: 30px 0;
+}
+
+.statistika .wrap {
+    display: flex;
+    justify-content: space-between;
+}
+
+.statistika .item {
+    text-align: center;
+}
+
+.statistika h2 {
+    font-family: Red Hat Display;
+    font-weight: 700;
+    font-size: 56px;
+    leading-trim: NONE;
+    line-height: 70px;
+    letter-spacing: 0%;
+    color: #222222;
+    text-decoration: underline;
+    margin-bottom: 15px;
+}
+
+.statistika p {
+    font-family: Red Hat Display;
+    font-weight: 400;
+    font-size: 24px;
+    leading-trim: NONE;
+    line-height: 30px;
+    letter-spacing: 0%;
+    color: #555555;
+}
+
+@media (max-width:700px) {
+    .statistika .wrap {
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+    }
+}
